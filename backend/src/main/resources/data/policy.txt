@@ -1,0 +1,94 @@
+TRACKMIND DELIVERY POLICY DOCUMENT
+====================================
+
+1. DELIVERY TIMEFRAMES
+----------------------
+Standard Delivery: 3-5 business days from dispatch.
+Express Delivery: 1-2 business days from dispatch.
+Same-Day Delivery: Available in select metro cities (Mumbai, Delhi, Bangalore, Chennai, Hyderabad, Pune).
+International Delivery: 7-14 business days depending on destination country.
+
+Delivery timeframes are estimates and may vary due to external factors including weather conditions,
+public holidays, traffic disruptions, natural disasters, or high demand periods.
+
+2. ETA CALCULATION POLICY
+--------------------------
+Our AI system calculates ETAs using multiple data sources:
+- Historical delivery performance on the same route
+- Current weather conditions at origin and destination
+- Live traffic data from road networks
+- Current hub load and driver availability
+- Public holiday and event calendars
+
+ETAs are updated in real-time. Customers will be notified via email or SMS when ETA changes
+by more than 2 hours from the original estimate.
+
+3. DELAY POLICY
+----------------
+A delivery is considered delayed if it has not reached the destination within:
+- 24 hours past the estimated delivery date for standard orders
+- 12 hours past the estimated delivery date for express orders
+- 4 hours past the estimated delivery date for same-day orders
+
+In case of delays caused by:
+- Natural disasters or extreme weather: No penalty. Rescheduling is free.
+- Hub operational issues: Customer eligible for 10% discount on next order.
+- Driver issues: Customer eligible for free rescheduling or refund.
+- Address errors by customer: Rescheduling fee of Rs. 50 applies.
+
+4. MISSED DELIVERY POLICY
+--------------------------
+If a delivery attempt is missed:
+- Driver will attempt delivery 2 more times on subsequent days.
+- After 3 failed attempts, package is returned to origin hub.
+- Customer must arrange pickup from hub or pay re-delivery fee of Rs. 75.
+- Package is held at hub for 7 days before being returned to sender.
+
+5. REFUND POLICY
+-----------------
+Full refund is applicable when:
+- Package is lost in transit (confirmed after 10 business days past ETA).
+- Package is delivered damaged (must be reported within 48 hours of delivery).
+- Wrong item delivered (must be reported within 48 hours of delivery).
+- Delivery not attempted and package returned to sender.
+
+Partial refund (shipping cost only) is applicable when:
+- Customer refuses delivery without valid reason.
+- Package returned due to incorrect address provided by customer.
+
+Refunds are processed within 5-7 business days to the original payment method.
+
+6. RESCHEDULING POLICY
+-----------------------
+Customers can reschedule delivery:
+- Free of charge: Up to 2 times per order, at least 4 hours before the scheduled delivery window.
+- Fee of Rs. 50: Third reschedule or rescheduling less than 4 hours before window.
+- Not allowed: Same-day deliveries cannot be rescheduled once out for delivery.
+
+7. SPECIAL HANDLING
+--------------------
+Fragile items are marked and handled with extra care.
+Temperature-sensitive items are transported in climate-controlled vehicles.
+High-value items (above Rs. 10,000) require OTP verification at delivery.
+Hazardous materials follow special regulations and may have restricted delivery zones.
+
+8. CUSTOMER SUPPORT
+--------------------
+Support is available Monday to Saturday, 9 AM to 8 PM IST.
+Priority support is available for express and same-day deliveries 24/7.
+Complaints must be raised within 7 days of delivery or expected delivery date.
+Escalation to senior support can be requested if issue is not resolved within 48 hours.
+
+9. WEATHER DELAY THRESHOLDS
+-----------------------------
+Wind speed above 60 km/h: Delivery suspended in affected areas.
+Rainfall above 50mm/hour: Delivery suspended in affected areas.
+Temperature above 45°C: Express deliveries only in heat-affected zones.
+Fog visibility below 50m: Night deliveries suspended.
+
+10. HUB OPERATIONS
+-------------------
+Sorting hubs operate 24/7.
+Last acceptance time for same-day delivery: 12:00 PM noon.
+Last acceptance time for express delivery: 6:00 PM.
+Standard deliveries are dispatched in morning batches (6-8 AM).
